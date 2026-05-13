@@ -586,7 +586,6 @@ class LeapBimanualBoardLift(LeapBimanualManipulationArti):
                 contact_indices=contact_indices,                  # (N,4)
                 contact_mask=contact_mask,                        # (N,4)
                 task_contact_satisfied=task_contact_satisfied,
-                contact_coverage=1.0,
                 contact_forces_local=dir_world,
                 keypoint_palm_dirs_world=dir_world,
                 state_features_world=state_features_world,
